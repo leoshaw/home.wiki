@@ -1,7 +1,7 @@
 To checkout in home directory:
 ```
 git init .
-git remote add -t \* -f origin <repository-url>
-git checkout master
+git remote add origin git@github.com:leoshaw/home.git
+git pull origin master
 ```
-https://stackoverflow.com/questions/9864728/how-to-get-git-to-clone-into-current-directory
+https://stackoverflow.com/a/33695754/282005
